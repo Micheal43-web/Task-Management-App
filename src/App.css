@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --body-bg: #0c0e14;
+  --sideBar: #06090d;
+  --btn-color: #157aeb;
+  --card-color: #1a1e25;
+  --progress-color: #101e38;
+  --border: #30303033;
+  --text-color: #fff;
+  --delete: #ec3c24;
+}
+
+body {
+  background-color: var(--body-bg);
+  padding: 100px;
+  padding-top: 50px;
+}
+.header {
+  color: var(--text-color);
+}
+
+.inputs {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  gap: 2em;
+}
+.inputs input{
+  flex-grow: 2;
+  height: 30px;
+  border-radius: 20px;
+  border: none;
+  background-color: var(--sideBar);
+  padding-left: 20px;
+  outline: none;
+  color: var(--text-color);
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--btn-color);
+  border: none;
+  padding: 5px 20px;
+  border-radius: 20px;
+  flex-grow: 1;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+.btnIcon{
+  scale: .8;
+}
+
+.task {
+  background-color: var(--card-color);
+  color: var(--text-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 30px 50px;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+.task > span {
+  flex-grow: 1;
+  font-size: 25px;
+}
